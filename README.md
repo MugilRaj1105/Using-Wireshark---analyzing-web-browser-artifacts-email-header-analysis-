@@ -1,4 +1,4 @@
-# Using-Wireshark---analyzing-web-browser-artifacts-email-header-analysis
+[# Using-Wireshark---analyzing-web-browser-artifacts-email-header-analysis
 ## AIM:
 To use Wireshark to analyze web browser activities and inspect email headers from captured network traffic.
 ## Architecture Diagram:
@@ -57,6 +57,36 @@ flowchart TD
 ## OUTPUT:
 Captured Web Activity and Email Header Information
 
+### Packets Captured
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fa7ff6b-bb22-426e-998c-311a952d1e56" />
+
+
+###  HTTPS Traffic Filering
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c9cd2825-ab5b-46d9-b214-be9b1f5cf360" />
+
+### TCP Stream Follow up
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d5d210e-9218-4bc6-a5aa-65675e199fe7" />
+
+### DNS Query 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cd61f5cc-78c3-48c0-b3fb-0435405144be" />
+
+### DNS Query Follow-up and responses
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66282c36-ec83-4ce7-abec-2c6bd3462095" />
+
+
+### SMTP Filtering
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c3aa7480-90d0-40c9-9d5d-07bc400f0cb2" />
+
+
+### IMAP Filtering
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bfcd9ec7-2d4d-4c72-a34e-84c1b6c8f0e1" />
+
+### POP3 Filtering
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d9fb7c5e-cdb7-4347-bc6f-14a0ffe2bed2" />
+
+
 ## RESULT:
 Web browser artifacts and email headers were successfully analyzed using Wireshark.
 
+](https://github.com/MugilRaj1105/Network-traffic-capture-and-analysis-with-Wireshark-)
